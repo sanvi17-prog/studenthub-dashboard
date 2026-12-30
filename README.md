@@ -46,7 +46,7 @@ src/
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/sanvi17-prog/studenthub-dashboard.git
 ```
 
 Navigate into the project:
