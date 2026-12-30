@@ -76,6 +76,10 @@ npm run dev
 | `/settings` | Settings |
 | `*` | 404 Not Found |
 
+#dashboard preview
+/Screenshot 2026-12-31 011819.png
+
+
 ## State Management
 
 StudentHub uses React Context API to share student records across multiple routes. Adding or deleting students updates the Dashboard statistics automatically.
